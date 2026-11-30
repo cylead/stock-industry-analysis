@@ -27,6 +27,19 @@ Use sequential IDs beginning with `ISSUE-001`. Create an entry as soon as a qual
 
 ## Recorded issues
 
+## ISSUE-009 — WorldCom's 1999 cutoff and merger accounting break comparability
+
+- **Status:** Resolved
+- **Opened:** 2026-11-30
+- **Resolved:** 2026-11-30
+- **Affected area:** [WorldCom Five Forces report](company-analyses/WCOM_Five_Forces_Analysis.md), profitability baseline and growth comparisons.
+- **Problem and impact:** The FY1999 annual report was filed after the historical cutoff. Available annual disclosures also mix reporting bases and recognize acquired capital and operating results over different spans in major closing years. Treating those figures as a common series would overstate what a year-end 1999 investor could infer about profitability and growth.
+- **Root cause or hypothesis:** The MFS and MCI acquisitions changed the capital base near or during their closing years. The FY1998 filing also reflects the Brooks Fiber Properties pooling and reclassifies inbound international settlements.
+- **Chosen solution:** Verified filing dates in EDGAR and anchored the annual baseline on FY1994–98. Labeled the earlier and later line-cost proxies by filing basis, omitted the capital-return proxy for 1996 and 1998, and left both five-year averages unavailable. Used management's pro forma comparisons alongside reported 1999 growth.
+- **Rationale:** Each displayed ratio can be traced to an identified filing and reproduced. The treatment avoids implying a uniform operating history across acquisitions.
+- **Alternatives considered:** Including the FY1999 annual results would cross the cutoff. Averaging the line-cost ratios across reporting bases or dividing closing-year operating income by the full acquired capital would obscure the accounting and timing differences.
+- **Follow-up/prevention:** Verify filing availability and align acquisition dates with numerator and denominator periods in future historical reports.
+
 ## ISSUE-008 — Cached comment attribution was treated as verified outreach context
 
 - **Status:** Resolved
